@@ -50,12 +50,6 @@ Ridge Regression performed best overall. Regularization appears to improve stabi
 - `data/README.md` — dataset acquisition instructions.
 - `data/Online Retail.xlsx` — supplied **in the downloadable project ZIP** for convenient rerunning; excluded from Git commits by `.gitignore`.
 
-## Running in VS Code
-1. Extract the project ZIP, open the folder in VS Code, and select a Python environment.
-2. Install packages: `pip install -r requirements.txt`.
-3. Make sure `data/Online Retail.xlsx` is present (included in ZIP; alternatively download it from UCI).
-4. Open `Project_Deliverable_2.ipynb` and select **Run All** to reproduce the outputs.
-5. Create a public GitHub repository named `MSCS_634_ProjectDeliverable_2`, push the project files (the large Excel source is excluded by default), and submit its link to the instructor.
 
 ## References
 Chen, D. (2015). *Online Retail* [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33  

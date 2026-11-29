@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor temporary files
+.DS_Store
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# Locally downloaded datasets
+Online Retail.xlsx
+online+retail.zip
+*.xlsx
+*.xls
+
+# Build / distribution artifacts
+build/
+dist/
+*.egg-info/
